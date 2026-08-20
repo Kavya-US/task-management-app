@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    padding: 30px;
+    color: #1f2937;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #2563eb;
+    font-size: 36px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+/* Logout button */
+.container > button {
+    display: block;
+    width: auto;
+    margin: 0 auto 25px;
+    padding: 9px 20px;
+    background: #ef4444;
+    font-size: 14px;
+}
+
+.container > button:hover {
+    background: #dc2626;
+}
+
+/* Task input section */
+.task-form {
+    background: white;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 28px;
+}
+
+.task-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.task-form input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* My Tasks heading */
+h2 {
+    margin-bottom: 15px;
+    color: #111827;
+}
+
+/* Individual task */
+.task {
+    background: white;
+    padding: 18px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.task h3 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.task p {
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+/* Completed task */
+.completed {
+    text-decoration: line-through;
+    opacity: 0.55;
+}
+
+/* Task buttons */
+.task button {
+    width: auto;
+    margin-right: 6px;
+    margin-top: 8px;
+    padding: 8px 13px;
+    font-size: 13px;
+}
+
+/* Mobile-friendly */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .task-form {
+        padding: 17px;
+    }
+
+    .task button {
+        margin-bottom: 5px;
+    }
+}

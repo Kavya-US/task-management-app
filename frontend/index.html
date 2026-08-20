@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimpleTask - Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📝 SimpleTask</h1>
+        <p class="subtitle">Manage your tasks easily</p>
+
+        <button onclick="logout()">Logout</button>
+
+        <div class="task-form">
+            <input type="text" id="title" placeholder="Task title">
+
+            <input type="text" id="description" placeholder="Description">
+
+            <input type="date" id="dueDate">
+
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <h2>My Tasks</h2>
+
+        <div id="taskList">
+            <p>Loading tasks...</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
